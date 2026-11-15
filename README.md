@@ -9,7 +9,7 @@
 
 Download FPSS Beta 1.0.1
 
-* **Direct Download:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.1.zip)
+* **Direct Download:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS.beta.1.0.1/FPSS.beta.1.0.1.zip)
 * **All Releases & Notes:** [GitHub Releases Page](https://github.com/3RUC3L33/FPSS/releases)
 * **Security Verification:** [VirusTotal Scan Report](https://www.virustotal.com/gui/file/b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39) (`SHA-256: b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39`)
 
@@ -113,7 +113,7 @@ If FPSS helped smooth out your gameplay or saved your electricity bill, consider
 
 دانلود FPSS Beta 1.0.1
 
-* **دانلود مستقیم:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.1.zip)
+* **دانلود مستقیم:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS.beta.1.0.1/FPSS.beta.1.0.1.zip)
 * **صفحه انتشارها (Releases):** [مشاهده در گیتهاب](https://github.com/3RUC3L33/FPSS/releases)
 * **تاییدیه امنیت:** [گزارش اسکن ویروس توتال](https://www.virustotal.com/gui/file/b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39)
 * (`SHA-256: b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39`)
