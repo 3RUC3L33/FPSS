@@ -7,11 +7,11 @@
 
 ## 📥 Download
 
-Download FPSS Beta 1.0
+Download FPSS Beta 1.0.1
 
-* **Direct Download:** [FPSS.beta.1.0.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.zip)
+* **Direct Download:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.1.zip)
 * **All Releases & Notes:** [GitHub Releases Page](https://github.com/3RUC3L33/FPSS/releases)
-* **Security Verification:** [VirusTotal Scan Report](https://www.virustotal.com/gui/file/fcd43c9a2571066e641a6bd45518542086e446481a841dd9ee7bd8a90f153e01) (`SHA-256: fcd43c9a2571066e641a6bd45518542086e446481a841dd9ee7bd8a90f153e01`)
+* **Security Verification:** [VirusTotal Scan Report](https://www.virustotal.com/gui/file/b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39) (`SHA-256: b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39`)
 
 > **Quick Start:** Extract `FPSS.beta.1.0.zip` into a folder and run `FPSS.exe`. If a protected game requires elevated permissions, FPSS will automatically prompt you to relaunch with administrator rights.
 >
@@ -111,12 +111,12 @@ If FPSS helped smooth out your gameplay or saved your electricity bill, consider
 ---
 ## 📥 دانلود برنامه
 
-دانلود FPSS Beta 1.0
+دانلود FPSS Beta 1.0.1
 
-* **دانلود مستقیم:** [FPSS.beta.1.0.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.zip)
+* **دانلود مستقیم:** [FPSS.beta.1.0.1.zip](https://github.com/3RUC3L33/FPSS/releases/download/FPSS/FPSS.beta.1.0.1.zip)
 * **صفحه انتشارها (Releases):** [مشاهده در گیتهاب](https://github.com/3RUC3L33/FPSS/releases)
-* **تاییدیه امنیت:** [گزارش اسکن ویروس توتال](https://www.virustotal.com/gui/file/fcd43c9a2571066e641a6bd45518542086e446481a841dd9ee7bd8a90f153e01)
-* (`SHA-256: fcd43c9a2571066e641a6bd45518542086e446481a841dd9ee7bd8a90f153e01`)
+* **تاییدیه امنیت:** [گزارش اسکن ویروس توتال](https://www.virustotal.com/gui/file/b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39)
+* (`SHA-256: b520fab1d11ae0a96a0a38773d9a0eae72afcac8772e484b36bf93b399a47c39`)
 
 > **راهنمای سریع:** فایل `FPSS.beta.1.0.zip` را از حالت فشرده خارج کرده و فایل `FPSS.exe` را اجرا کنید. در صورتی که یک بازی محافظت ‌شده به دسترسی ادمین نیاز داشته باشد، برنامه به صورت خودکار به شما اطلاع خواهد داد.
 >
