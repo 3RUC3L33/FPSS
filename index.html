@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FPSS - FPS Stabilizer (Frame Per Second Stabilizer) for Windows</title>
+  <meta name="description" content="Download FPSS (Frame Per Second Stabilizer), a free Windows utility that removes screen tearing, lowers input lag, syncs G-Sync/FreeSync, and cuts AFK power usage." />
+  <meta name="keywords" content="FPSS, Frame Per Second Stabilizer, FPS Stabilizer, FPS limiter, G-Sync, FreeSync, VRR, input lag reducer, screen tearing fix, Windows 10, Windows 11" />
+  <link rel="canonical" href="https://github.io" />
+
+  <!-- Open Graph for Social Sharing -->
+  <meta property="og:title" content="FPSS - Frame Per Second Stabilizer" />
+  <meta property="og:description" content="Lightweight Windows utility to eliminate screen tearing, reduce input latency, and optimize power consumption." />
+  <meta property="og:image" content="https://githubusercontent.com" />
+  <meta property="og:url" content="https://github.io" />
+  <meta property="og:type" content="website" />
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FPSS (Frame Per Second Stabilizer)",
+    "alternateName": "FPS Stabilizer",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "softwareVersion": "Beta 1.0.1",
+    "url": "https://github.io",
+    "downloadUrl": "https://github.com"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --border: #1f2736;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #00d084;
+      --accent-hover: #00b371;
+      --warn: #f85149;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    header { text-align: center; padding: 2rem 0 2.5rem; }
+    h1 { font-size: 2.3rem; margin-bottom: 0.6rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin: 0 auto 1.5rem; }
+    .btn-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #051b11; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .preview {
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .preview img {
+      max-width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      margin: 2.5rem 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.3rem;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .warning {
+      background: rgba(248, 81, 73, 0.08);
+      border: 1px solid rgba(248, 81, 73, 0.4);
+      border-radius: 10px;
+      padding: 1.2rem 1.4rem;
+      margin: 2rem 0;
+    }
+    .warning h3 { color: var(--warn); margin-bottom: 0.4rem; font-size: 1.05rem; }
+    .warning p { font-size: 0.92rem; color: var(--text); }
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>FPSS — Frame Per Second Stabilizer</h1>
+      <p class="subtitle">
+        A lightweight Windows 10 &amp; 11 utility designed to eliminate screen tearing, reduce input latency, align G-Sync/FreeSync refresh rates, and save GPU power.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://github.com">Download FPSS Beta 1.0.1</a>
+        <a class="btn btn-secondary" href="https://github.com">View on GitHub</a>
+      </div>
+    </header>
+
+    <div class="preview">
+      <img src="https://githubusercontent.com" alt="FPSS Frame Per Second Stabilizer Windows App Interface" />
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Hardware-Driven VRR Sync</h2>
+        <p>Reads your monitor's exact refresh rate (Hz) and GPU vendor (NVIDIA, AMD, Intel) to lock frame rates inside your ideal G-Sync, FreeSync, or VRR window without V-Sync lag.</p>
+      </div>
+      <div class="card">
+        <h2>Ultra-Low Input Latency</h2>
+        <p>Caps frame rates cleanly without building up frame-pacing queues, keeping mouse and keyboard response snappy during gameplay.</p>
+      </div>
+      <div class="card">
+        <h2>Per-Game Auto Profiles</h2>
+        <p>Saves custom frame limits for each title and automatically applies them the moment you launch your game.</p>
+      </div>
+      <div class="card">
+        <h2>Real-Time Frame Graphs</h2>
+        <p>Built-in FPS and frame-time telemetry graphs help you spot micro-stutters and jitter immediately while tuning settings.</p>
+      </div>
+      <div class="card">
+        <h2>1.0 FPS AFK Power Saver</h2>
+        <p>Throttles your game down to 1.0 FPS while away from keyboard, cutting GPU heat and electricity draw until you return.</p>
+      </div>
+      <div class="card">
+        <h2>Custom Themes &amp; Hotkeys</h2>
+        <p>Includes Dark, Light, and Acrylic modes, 12 accent presets, full color picker, and global hotkeys for instant toggling.</p>
+      </div>
+    </section>
+
+    <div class="warning">
+      <h3>⚠ Anti-Cheat Notice</h3>
+      <p>
+        Safe to leave open while idle, but <strong>never target multiplayer games protected by anti-cheat</strong> (such as Valorant, CS2, Fortnite, Apex Legends, or Call of Duty). Use FPSS only on single-player or non-anti-cheat titles.
+      </p>
+    </div>
+
+    <footer>
+      <p>
+        Created by <a href="https://github.com">3RUC3L33</a> • Closed-Source Freeware •
+        <a href="https://github.com">Releases &amp; VirusTotal Report</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
